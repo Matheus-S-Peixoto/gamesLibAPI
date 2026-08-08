@@ -1,0 +1,23 @@
+{
+  "name": "gameslibapi",
+  "version": "1.0.0",
+  "description": "Games library API",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --watch ./src/app.js",
+    "start": "node ./src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matheus-S-Peixoto/gamesLibAPI.git"
+  },
+  "author": "Matheus Peixoto",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Matheus-S-Peixoto/gamesLibAPI/issues"
+  },
+  "homepage": "https://github.com/Matheus-S-Peixoto/gamesLibAPI#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
